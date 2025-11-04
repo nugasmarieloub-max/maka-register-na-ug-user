@@ -1,0 +1,144 @@
+[04-Nov-2025 14:56:44 UTC] === New Request ===
+[04-Nov-2025 14:56:44 UTC] Method: POST
+[04-Nov-2025 14:56:44 UTC] Action: signup
+[04-Nov-2025 14:56:44 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:44 UTC] Processing signup request
+[04-Nov-2025 14:56:44 UTC] Validating data...
+[04-Nov-2025 14:56:44 UTC] User registration successful
+[04-Nov-2025 14:56:47 UTC] === New Request ===
+[04-Nov-2025 14:56:47 UTC] Method: POST
+[04-Nov-2025 14:56:47 UTC] Action: signup
+[04-Nov-2025 14:56:47 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:47 UTC] Processing signup request
+[04-Nov-2025 14:56:47 UTC] Validating data...
+[04-Nov-2025 14:56:47 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:56:47 UTC] === New Request ===
+[04-Nov-2025 14:56:47 UTC] Method: POST
+[04-Nov-2025 14:56:47 UTC] Action: signup
+[04-Nov-2025 14:56:47 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:47 UTC] Processing signup request
+[04-Nov-2025 14:56:47 UTC] Validating data...
+[04-Nov-2025 14:56:47 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:56:48 UTC] === New Request ===
+[04-Nov-2025 14:56:48 UTC] Method: POST
+[04-Nov-2025 14:56:48 UTC] Action: signup
+[04-Nov-2025 14:56:48 UTC] POST data: Array
+(
+    [firstname] => Marie Lou
+    [lastname] => Nugas
+    [phone] => 09703735659
+    [birthdate] => 2004-12-04
+    [suffix] => 
+    [gender] => female
+    [email] => meme@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:56:48 UTC] Processing signup request
+[04-Nov-2025 14:56:48 UTC] Validating data...
+[04-Nov-2025 14:56:48 UTC] Email already exists: meme@yahoo.com
+[04-Nov-2025 14:58:26 UTC] === New Request ===
+[04-Nov-2025 14:58:26 UTC] Method: POST
+[04-Nov-2025 14:58:26 UTC] Action: signup
+[04-Nov-2025 14:58:26 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:26 UTC] Processing signup request
+[04-Nov-2025 14:58:26 UTC] Validating data...
+[04-Nov-2025 14:58:26 UTC] User registration successful
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
+[04-Nov-2025 14:58:27 UTC] === New Request ===
+[04-Nov-2025 14:58:27 UTC] Method: POST
+[04-Nov-2025 14:58:27 UTC] Action: signup
+[04-Nov-2025 14:58:27 UTC] POST data: Array
+(
+    [firstname] => Magi
+    [lastname] => Sabul
+    [phone] => 09876734456
+    [birthdate] => 2003-05-19
+    [suffix] => 
+    [gender] => male
+    [email] => magi@yahoo.com
+    [password] => 12345678eM@
+)
+
+[04-Nov-2025 14:58:27 UTC] Processing signup request
+[04-Nov-2025 14:58:27 UTC] Validating data...
+[04-Nov-2025 14:58:27 UTC] Email already exists: magi@yahoo.com
